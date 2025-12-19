@@ -1,0 +1,30 @@
+[project]
+name = "ragdemo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "faiss-cpu>=1.12.0",
+    "groq>=0.34.1",
+    "ipykernel>=7.1.0",
+    "ir>=0.0.6",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.27",
+    "langchain-groq>=0.3.8",
+    "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.30",
+    "langgraph>=0.6.5",
+    "numpy>=2.3.2",
+    "openai>=1.99.9",
+    "pillow>=11.3.0",
+    "pydantic>=2.11.7",
+    "pymupdf>=1.26.6",
+    "pypdf>=6.0.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.4",
+    "sentence-transformers>=5.1.2",
+    "streamlit>=1.48.1",
+    "wikipedia>=1.4.0",
+]
