@@ -25,8 +25,7 @@ class Config:
     
     # Default URLs
     DEFAULT_URLS = [
-        "https://lilianweng.github.io/posts/2023-06-23-agent/",
-        "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/"
+        
     ]
     
     @classmethod

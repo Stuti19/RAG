@@ -106,8 +106,10 @@ class DocumentProcessor:
                 print(f"🌐 Loading URL: {src}")
                 docs.extend(self.load_from_url(src))
         
-        # Always load from data folder
-        docs.extend(self.load_from_data_folder())
+        # NOTE: Loading from local `data/` folder is disabled per runtime configuration
+        # and user request. If you want to re-enable local data ingestion, uncomment
+        # the following line.
+        # docs.extend(self.load_from_data_folder())
         
         return docs
     
